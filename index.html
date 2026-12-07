@@ -636,7 +636,7 @@ const links=[...document.querySelectorAll('.dock a')];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.dock,.top').forEach(x=>x.classList.toggle('dk',e.target.id==='home'||e.target.id==='contact'));links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}}),{rootMargin:'-50% 0px -50% 0px'});
 document.querySelectorAll('main section').forEach(s=>io.observe(s));
 // contact form: sends through Formspree if FORM_ENDPOINT is set, otherwise opens the visitor's email app
-const FORM_ENDPOINT=''; // e.g. 'https://formspree.io/f/xxxxxxxx'  (see the setup steps)
+const FORM_ENDPOINT='https://formspree.io/f/xrppeppj'; // e.g. 'https://formspree.io/f/xxxxxxxx'  (see the setup steps)
 const cf=$('#cform'),cst=$('#cst');
 cf.addEventListener('submit',async e=>{
  e.preventDefault();
